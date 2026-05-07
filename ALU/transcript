@@ -1,0 +1,20 @@
+vsim -gui work.alu_tb
+# vsim -gui work.alu_tb 
+# Start time: 21:46:57 on Mar 26,2026
+# Loading work.alu_tb
+# Loading work.alu_2bit
+add wave sim:/alu_tb/*
+run -continue
+# WARNING: No extended dataflow license exists
+run
+# A=01 B=10 sel=000 Y=11
+# A=01 B=10 sel=001 Y=11
+# A=01 B=10 sel=010 Y=00
+# A=01 B=10 sel=011 Y=11
+# A=01 B=10 sel=100 Y=11
+# ** Note: $stop    : C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v(28)
+#    Time: 50 ps  Iteration: 0  Instance: /alu_tb
+# Break in Module alu_tb at C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v line 28
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/YASHAS S/OneDrive/Desktop/ALU/wave.do}
+# End time: 00:04:34 on Mar 27,2026, Elapsed time: 2:17:37
+# Errors: 0, Warnings: 1

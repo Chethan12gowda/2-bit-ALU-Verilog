@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+valu_2bit
+Z0 !s110 1774366001
+!i10b 1
+!s100 e0E32W>En194KGLa9UQ:71
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ic[@5315E3]5`JFZMWV69m1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/YASHAS S/OneDrive/Desktop/ALU
+w1774365998
+8C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_2bit.v
+FC:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_2bit.v
+!i122 2
+L0 1 19
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1774366001.000000
+!s107 C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_2bit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_2bit.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+valu_tb
+R0
+!i10b 1
+!s100 K0b69gEaJKRJmKQD9OPh33
+R1
+I@2XbjQG?URnQ_7JVZHkLT1
+R2
+R3
+w1774365739
+8C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v
+FC:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v
+!i122 3
+L0 3 29
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/YASHAS S/OneDrive/Desktop/ALU/alu_tb.v|
+!i113 1
+R6
+R7
